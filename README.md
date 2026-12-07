@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PDC LAB PROJECT — Java 17
 Distributed Phishing URL Detector
 CPU-only educational heuristic scanner. No URLs are fetched. Scores are not proof of phishing.
@@ -15,3 +16,6 @@ Masroor edits Masroor/ (GUI, benchmarking, CSV). Hamza edits Hamza/ (heuristics,
 
 ## Limitations
 No MPI, performance charts, repeated benchmark trials, or authenticated remote workers yet. GUI timings are single-run measurements. Windows PowerShell and GUI were not execution-tested; Java compilation and local/distributed smoke tests passed on Linux with Java 17 target.
+=======
+# PDC-LAB-PROJECT
+>>>>>>> 6b8a78fb8f6b5b5a9afc8f3cf7911a6fed5e9acb
