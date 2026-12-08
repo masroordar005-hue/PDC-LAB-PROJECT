@@ -1,3 +1,3 @@
 package pdc;
 import java.net.*;import java.io.*;import java.util.*;import java.util.concurrent.*;
-public class Master {public static int[] 
+public class Master {public static int[] scan(L
