@@ -3,4 +3,4 @@ import java.net.URI;
 import java.util.*;
 import java.util.concurrent.*;
 public class Detector {
- public static int score(String s){try{URI u=URI.create(s);String h=u.getHost();if(h==null||!Set.of("http","https").contains(u.getScheme()))return -1;int n=0; if(u.getScheme().equals("http"))n++;if(h.matches("[0-9.]+"))n+=2;if(u.getUserInfo()!=null)n+=2;if(s.toLowerCase(Locale.ROOT).matches(".*(verify|login|password|urgent).*"))n+=2;if(s.
+ public static int score(String s){try{URI u=URI.create(s);String h=u.getHost();if(h==null||!Set.of("http","https").contains(u.getScheme()))return -1;int n=0; if(u.getScheme().equals("http"))n++;if(h.matches("[0-9.]+"))n+=2;if(u.getUserInfo()!=null)n+=2;if(s.toLowerCase(Locale.ROOT).matches(".*(verify|login|password|urgent).*"))n+=2;if(s.lengt
