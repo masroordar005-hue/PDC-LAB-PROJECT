@@ -1,3 +1,3 @@
 package pdc;
 import java.net.*;import java.io.*;
-public class W
+public class Worker
