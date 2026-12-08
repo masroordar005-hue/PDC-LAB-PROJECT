@@ -1,2 +1,2 @@
 package pdc;
-impor
+import ja
