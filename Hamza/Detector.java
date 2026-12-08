@@ -3,4 +3,4 @@ import java.net.URI;
 import java.util.*;
 import java.util.concurrent.*;
 public class Detector {
- public static int score(String 
+ public static int score(String s){tr
