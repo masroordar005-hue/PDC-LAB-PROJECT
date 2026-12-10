@@ -85,3 +85,4 @@
 - Efficiency divides speedup by the selected thread count and reports a percentage.
 
 ## Distributed entry point
+- The local comparison runs before the TCP scan.
