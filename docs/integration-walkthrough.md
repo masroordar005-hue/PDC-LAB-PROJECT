@@ -72,3 +72,4 @@
 
 ## Local agreement
 - App runs the three local modes on the same prepared list.
+- Arrays.equals checks sequential scores against the fixed-pool scores.
