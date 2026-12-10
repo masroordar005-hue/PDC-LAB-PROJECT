@@ -76,3 +76,5 @@
 - A second equality check compares sequential and Fork/Join scores.
 - A mismatch raises an exception before results are displayed.
 - This comparison covers both score values and ordering.
+
+## Local timing
