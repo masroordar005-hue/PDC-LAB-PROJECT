@@ -20,3 +20,5 @@
 - Blank lines are filtered out.
 - An empty list produces the Enter URLs status.
 - The spinner supplies the thread count for the two parallel local modes.
+
+## Swing lifecycle
