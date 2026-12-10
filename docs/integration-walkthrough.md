@@ -38,3 +38,4 @@
 ## Scheme and host signals
 - Plain HTTP adds one point.
 - HTTPS adds zero points for the scheme check.
+- A host made of digits and dots adds two points.
