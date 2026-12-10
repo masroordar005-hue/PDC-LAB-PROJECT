@@ -97,3 +97,5 @@
 - Each job receives a contiguous slice of the input.
 - The partition boundaries cover the list in input order.
 - A worker can receive an empty slice when there are more workers than URLs.
+
+## Coordinator connections
