@@ -108,3 +108,4 @@
 ## Request framing
 - The coordinator wraps the socket output in DataOutputStream.
 - Each request begins with an integer URL count.
+- The URLs follow in their original slice order.
