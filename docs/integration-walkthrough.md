@@ -88,3 +88,4 @@
 - The local comparison runs before the TCP scan.
 - App sends the prepared input list to Master.scan.
 - The GUI passes worker ports 5001 and 5002.
+- Master refuses an empty port list.
