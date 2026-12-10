@@ -141,3 +141,4 @@
 - The method can still return its local scores after a TCP error.
 
 ## Result display
+- The GUI retrieves the finished score array in the done callback.
