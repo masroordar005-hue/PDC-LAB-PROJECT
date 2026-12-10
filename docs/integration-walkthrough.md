@@ -115,3 +115,4 @@
 ## Worker listener
 - Worker takes its bind port from the first command-line argument.
 - It binds a ServerSocket on the loopback address.
+- The listener accepts connections in a loop.
