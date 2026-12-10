@@ -99,3 +99,4 @@
 - A worker can receive an empty slice when there are more workers than URLs.
 
 ## Coordinator connections
+- Master uses a fixed pool sized to the port list.
