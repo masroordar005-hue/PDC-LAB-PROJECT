@@ -79,3 +79,4 @@
 
 ## Local timing
 - System.nanoTime supplies the timestamps.
+- Each local mode has its own measured interval.
