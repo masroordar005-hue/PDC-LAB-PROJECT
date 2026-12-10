@@ -74,3 +74,4 @@
 - App runs the three local modes on the same prepared list.
 - Arrays.equals checks sequential scores against the fixed-pool scores.
 - A second equality check compares sequential and Fork/Join scores.
+- A mismatch raises an exception before results are displayed.
