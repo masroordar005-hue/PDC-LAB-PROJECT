@@ -137,3 +137,4 @@
 - App compares the TCP score array against its sequential baseline.
 - Matching results add distributed timing to the status label.
 - A difference raises a distributed mismatch exception inside the TCP block.
+- The surrounding catch presents TCP errors as a Workers unavailable status.
