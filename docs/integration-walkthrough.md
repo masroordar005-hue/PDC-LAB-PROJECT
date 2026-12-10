@@ -13,3 +13,5 @@
 - Load file replaces the input with the selected file contents.
 - The file chooser keeps file selection inside the GUI.
 - File-reading exceptions appear in the status label.
+
+## Scan preparation
