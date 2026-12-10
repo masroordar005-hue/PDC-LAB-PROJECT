@@ -23,3 +23,4 @@
 
 ## Swing lifecycle
 - The main method creates the window on the event dispatch thread.
+- The Compare button is disabled before background work starts.
