@@ -148,3 +148,4 @@
 - Scores of two or more are Suspicious and other valid scores are Low risk.
 
 ## CSV output
+- Export CSV opens a save dialog.
