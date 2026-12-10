@@ -25,3 +25,4 @@
 - The main method creates the window on the event dispatch thread.
 - The Compare button is disabled before background work starts.
 - SwingWorker performs the scans off the event dispatch thread.
+- The done callback updates the table after scoring completes.
