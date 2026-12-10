@@ -57,3 +57,4 @@
 - The app uses this array as the comparison baseline.
 
 ## Fixed thread pool
+- Detector.parallel creates an executor with the selected thread count.
