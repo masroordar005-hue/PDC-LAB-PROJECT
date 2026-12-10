@@ -65,3 +65,4 @@
 
 ## Fork/Join pool
 - Detector.forkJoin allocates an output array before starting tasks.
+- The root task spans the whole input list.
