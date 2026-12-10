@@ -94,3 +94,4 @@
 ## Partitioning
 - Master creates one job per configured worker port.
 - Range boundaries use each worker index and the total URL count.
+- Each job receives a contiguous slice of the input.
