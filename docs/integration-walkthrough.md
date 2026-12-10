@@ -22,3 +22,4 @@
 - The spinner supplies the thread count for the two parallel local modes.
 
 ## Swing lifecycle
+- The main method creates the window on the event dispatch thread.
