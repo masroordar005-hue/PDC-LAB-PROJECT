@@ -69,3 +69,5 @@
 - A task scores its range directly when it contains 32 URLs or fewer.
 - A larger task divides the range at its midpoint.
 - The pool shuts down after the root task returns.
+
+## Local agreement
