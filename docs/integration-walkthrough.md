@@ -2,3 +2,4 @@
 
 ## Team responsibilities
 - Masroor owns the Swing application entry point.
+- Hamza implements URL scoring and local execution modes.
