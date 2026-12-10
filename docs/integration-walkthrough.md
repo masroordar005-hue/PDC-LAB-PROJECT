@@ -173,3 +173,4 @@
 - The fixed-pool and Fork/Join paths include pool setup work.
 - The distributed interval includes connections and request-response traffic.
 - Small batches can spend proportionally more time on setup.
+- Scores and timings answer separate questions about correctness and execution cost.
