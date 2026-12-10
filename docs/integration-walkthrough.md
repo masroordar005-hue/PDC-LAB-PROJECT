@@ -142,3 +142,4 @@
 
 ## Result display
 - The GUI retrieves the finished score array in the done callback.
+- The previous table rows are cleared.
