@@ -128,3 +128,4 @@
 
 ## Response ordering
 - The response scores follow the request order.
+- Each coordinator job reads exactly its assigned number of integers.
