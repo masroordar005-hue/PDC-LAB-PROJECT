@@ -145,3 +145,4 @@
 - The previous table rows are cleared.
 - Each row pairs a URL with its matching score.
 - A negative score is labeled Invalid.
+- Scores of two or more are Suspicious and other valid scores are Low risk.
