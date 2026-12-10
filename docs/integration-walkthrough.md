@@ -67,3 +67,4 @@
 - Detector.forkJoin allocates an output array before starting tasks.
 - The root task spans the whole input list.
 - A task scores its range directly when it contains 32 URLs or fewer.
+- A larger task divides the range at its midpoint.
