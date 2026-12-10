@@ -153,3 +153,5 @@
 - The URL field is surrounded by double quotes.
 - Embedded double quotes in URLs are doubled.
 - The file uses the current rows from the result table.
+
+## Build and launch
