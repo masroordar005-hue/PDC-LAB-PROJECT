@@ -171,3 +171,4 @@
 ## Reading the benchmark
 - The GUI times one run per mode for each click.
 - The fixed-pool and Fork/Join paths include pool setup work.
+- The distributed interval includes connections and request-response traffic.
