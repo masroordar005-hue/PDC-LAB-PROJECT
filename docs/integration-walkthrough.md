@@ -139,3 +139,5 @@
 - A difference raises a distributed mismatch exception inside the TCP block.
 - The surrounding catch presents TCP errors as a Workers unavailable status.
 - The method can still return its local scores after a TCP error.
+
+## Result display
