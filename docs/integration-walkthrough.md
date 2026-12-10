@@ -92,3 +92,4 @@
 - The coordinator returns a score array to the GUI.
 
 ## Partitioning
+- Master creates one job per configured worker port.
