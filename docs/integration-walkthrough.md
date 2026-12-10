@@ -104,3 +104,5 @@
 - The connection target is 127.0.0.1 at the assigned port.
 - The connection timeout is three seconds.
 - The socket read timeout is ten seconds.
+
+## Request framing
