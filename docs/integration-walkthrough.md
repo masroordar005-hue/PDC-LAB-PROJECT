@@ -64,3 +64,4 @@
 - The executor is shut down in a finally block.
 
 ## Fork/Join pool
+- Detector.forkJoin allocates an output array before starting tasks.
