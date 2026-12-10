@@ -32,3 +32,4 @@
 - Detector.score accepts a single URL string.
 - URI parsing supplies the scheme and host.
 - The accepted schemes are HTTP and HTTPS in lowercase.
+- A missing host or parsing error returns -1.
