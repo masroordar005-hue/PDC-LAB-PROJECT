@@ -9,3 +9,4 @@
 
 ## User input
 - The GUI accepts one URL per line.
+- The input area starts with two example URLs.
