@@ -180,3 +180,4 @@
 - Hamza's scoring code is called by both the GUI's local modes and the worker processes.
 - Abdullah's coordinator links the GUI to the worker scoring path over TCP.
 - The workers listen on the same machine through loopback.
+- The smoke test verifies that all paths agree when the worker processes are available.
