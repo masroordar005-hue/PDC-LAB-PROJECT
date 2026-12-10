@@ -86,3 +86,4 @@
 
 ## Distributed entry point
 - The local comparison runs before the TCP scan.
+- App sends the prepared input list to Master.scan.
