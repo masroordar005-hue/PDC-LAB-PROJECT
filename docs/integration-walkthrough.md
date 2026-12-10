@@ -10,3 +10,4 @@
 ## User input
 - The GUI accepts one URL per line.
 - The input area starts with two example URLs.
+- Load file replaces the input with the selected file contents.
