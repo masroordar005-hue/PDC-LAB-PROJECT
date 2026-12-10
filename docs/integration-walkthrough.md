@@ -127,3 +127,4 @@
 - The worker writes one integer score per URL and flushes the output.
 
 ## Response ordering
+- The response scores follow the request order.
