@@ -31,3 +31,4 @@
 ## Shared scoring contract
 - Detector.score accepts a single URL string.
 - URI parsing supplies the scheme and host.
+- The accepted schemes are HTTP and HTTPS in lowercase.
