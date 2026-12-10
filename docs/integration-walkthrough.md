@@ -117,3 +117,4 @@
 - It binds a ServerSocket on the loopback address.
 - The listener accepts connections in a loop.
 - Each accepted socket has a ten-second read timeout.
+- The worker closes the accepted socket after serving it.
