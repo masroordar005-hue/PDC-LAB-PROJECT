@@ -52,3 +52,4 @@
 ## Sequential baseline
 - The sequential path streams the prepared list.
 - The stream maps each URL through Detector.score.
+- It collects the values in a primitive integer array.
