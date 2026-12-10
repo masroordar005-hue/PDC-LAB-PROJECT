@@ -27,3 +27,5 @@
 - SwingWorker performs the scans off the event dispatch thread.
 - The done callback updates the table after scoring completes.
 - The finally block re-enables Compare after success or failure.
+
+## Shared scoring contract
