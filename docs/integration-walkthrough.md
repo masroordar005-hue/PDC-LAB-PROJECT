@@ -125,3 +125,5 @@
 - It reads each URL with readUTF.
 - Each input is scored using Hamza's Detector.score.
 - The worker writes one integer score per URL and flushes the output.
+
+## Response ordering
