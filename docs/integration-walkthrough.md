@@ -143,3 +143,4 @@
 ## Result display
 - The GUI retrieves the finished score array in the done callback.
 - The previous table rows are cleared.
+- Each row pairs a URL with its matching score.
