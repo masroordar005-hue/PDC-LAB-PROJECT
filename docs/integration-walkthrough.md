@@ -82,3 +82,4 @@
 - Each local mode has its own measured interval.
 - The GUI converts nanoseconds to milliseconds.
 - Speedup divides sequential time by fixed-pool time.
+- Efficiency divides speedup by the selected thread count and reports a percentage.
