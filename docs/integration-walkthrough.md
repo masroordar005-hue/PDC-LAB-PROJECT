@@ -40,3 +40,4 @@
 - HTTPS adds zero points for the scheme check.
 - A host made of digits and dots adds two points.
 - The numeric-host check uses a regular expression.
+- These checks operate directly on the URL string and parsed URI.
