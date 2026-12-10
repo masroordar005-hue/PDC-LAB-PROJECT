@@ -160,3 +160,5 @@
 - The build launches pdc.Smoke and checks its exit code.
 - Launch pdc.App with out on the classpath to open the GUI.
 - Run a pdc.Worker process on each GUI-configured port to enable TCP scoring.
+
+## Smoke test
