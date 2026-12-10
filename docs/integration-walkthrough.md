@@ -165,3 +165,4 @@
 - The smoke test scans a benign example, a numeric HTTP example, and an invalid string.
 - The expected scores are 0, 5, and -1.
 - The test compares the local parallel arrays with the sequential result.
+- An argument enables the test's distributed comparison.
