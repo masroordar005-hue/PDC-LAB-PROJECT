@@ -176,3 +176,4 @@
 - Scores and timings answer separate questions about correctness and execution cost.
 
 ## Integration boundaries
+- Masroor's GUI controls the execution sequence and displays the combined results.
