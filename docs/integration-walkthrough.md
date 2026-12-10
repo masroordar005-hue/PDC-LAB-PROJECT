@@ -78,3 +78,4 @@
 - This comparison covers both score values and ordering.
 
 ## Local timing
+- System.nanoTime supplies the timestamps.
