@@ -54,3 +54,4 @@
 - The stream maps each URL through Detector.score.
 - It collects the values in a primitive integer array.
 - Input order determines the order of scores.
+- The app uses this array as the comparison baseline.
