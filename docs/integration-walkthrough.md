@@ -120,3 +120,4 @@
 - The worker closes the accepted socket after serving it.
 
 ## Worker scoring
+- DataInputStream reads the request count first.
