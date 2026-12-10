@@ -167,3 +167,5 @@
 - The test compares the local parallel arrays with the sequential result.
 - An argument enables the test's distributed comparison.
 - The test throws an assertion error when a result differs.
+
+## Reading the benchmark
