@@ -111,3 +111,5 @@
 - The URLs follow in their original slice order.
 - Each URL is written with writeUTF.
 - The coordinator flushes the request before it reads scores.
+
+## Worker listener
