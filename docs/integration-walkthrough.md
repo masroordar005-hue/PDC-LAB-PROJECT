@@ -156,3 +156,4 @@
 
 ## Build and launch
 - build.ps1 finds Java sources in the three collaborator directories and tests.
+- javac targets Java 17 and writes class files to out.
