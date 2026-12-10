@@ -169,3 +169,4 @@
 - The test throws an assertion error when a result differs.
 
 ## Reading the benchmark
+- The GUI times one run per mode for each click.
