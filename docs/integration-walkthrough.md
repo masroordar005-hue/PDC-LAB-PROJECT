@@ -17,3 +17,4 @@
 ## Scan preparation
 - The scan method reads the text area when Compare is clicked.
 - Each input line is trimmed.
+- Blank lines are filtered out.
