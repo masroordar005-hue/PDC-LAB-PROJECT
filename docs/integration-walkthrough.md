@@ -155,3 +155,4 @@
 - The file uses the current rows from the result table.
 
 ## Build and launch
+- build.ps1 finds Java sources in the three collaborator directories and tests.
