@@ -106,3 +106,4 @@
 - The socket read timeout is ten seconds.
 
 ## Request framing
+- The coordinator wraps the socket output in DataOutputStream.
