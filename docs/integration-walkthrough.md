@@ -43,3 +43,4 @@
 - These checks operate directly on the URL string and parsed URI.
 
 ## Additional scoring signals
+- User information in the URI adds two points.
