@@ -71,3 +71,4 @@
 - The pool shuts down after the root task returns.
 
 ## Local agreement
+- App runs the three local modes on the same prepared list.
