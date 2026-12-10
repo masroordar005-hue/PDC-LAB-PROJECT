@@ -107,3 +107,4 @@
 
 ## Request framing
 - The coordinator wraps the socket output in DataOutputStream.
+- Each request begins with an integer URL count.
