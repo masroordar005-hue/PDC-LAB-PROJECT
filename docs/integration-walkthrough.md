@@ -113,3 +113,4 @@
 - The coordinator flushes the request before it reads scores.
 
 ## Worker listener
+- Worker takes its bind port from the first command-line argument.
