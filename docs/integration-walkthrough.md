@@ -100,3 +100,4 @@
 
 ## Coordinator connections
 - Master uses a fixed pool sized to the port list.
+- Each job opens its own socket.
