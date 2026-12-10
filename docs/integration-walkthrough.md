@@ -8,3 +8,4 @@
 - The build compiles the modules into one class directory.
 
 ## User input
+- The GUI accepts one URL per line.
