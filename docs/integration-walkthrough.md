@@ -131,3 +131,4 @@
 - Each coordinator job reads exactly its assigned number of integers.
 - The coordinator writes scores into the corresponding output indices.
 - Each job owns a separate contiguous output range.
+- Master awaits all job futures before returning the shared array.
