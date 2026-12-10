@@ -178,3 +178,4 @@
 ## Integration boundaries
 - Masroor's GUI controls the execution sequence and displays the combined results.
 - Hamza's scoring code is called by both the GUI's local modes and the worker processes.
+- Abdullah's coordinator links the GUI to the worker scoring path over TCP.
