@@ -174,3 +174,5 @@
 - The distributed interval includes connections and request-response traffic.
 - Small batches can spend proportionally more time on setup.
 - Scores and timings answer separate questions about correctness and execution cost.
+
+## Integration boundaries
