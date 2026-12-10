@@ -101,3 +101,4 @@
 ## Coordinator connections
 - Master uses a fixed pool sized to the port list.
 - Each job opens its own socket.
+- The connection target is 127.0.0.1 at the assigned port.
