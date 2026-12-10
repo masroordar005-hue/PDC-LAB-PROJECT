@@ -50,3 +50,4 @@
 - A URL longer than 100 characters adds one point.
 
 ## Sequential baseline
+- The sequential path streams the prepared list.
