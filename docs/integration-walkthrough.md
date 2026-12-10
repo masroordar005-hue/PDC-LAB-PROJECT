@@ -151,3 +151,4 @@
 - Export CSV opens a save dialog.
 - The file starts with URL,Score,Result as its header.
 - The URL field is surrounded by double quotes.
+- Embedded double quotes in URLs are doubled.
