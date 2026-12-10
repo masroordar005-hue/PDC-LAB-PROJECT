@@ -29,3 +29,4 @@
 - The finally block re-enables Compare after success or failure.
 
 ## Shared scoring contract
+- Detector.score accepts a single URL string.
