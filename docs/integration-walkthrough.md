@@ -135,3 +135,4 @@
 
 ## Distributed agreement
 - App compares the TCP score array against its sequential baseline.
+- Matching results add distributed timing to the status label.
