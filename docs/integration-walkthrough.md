@@ -15,3 +15,4 @@
 - File-reading exceptions appear in the status label.
 
 ## Scan preparation
+- The scan method reads the text area when Compare is clicked.
