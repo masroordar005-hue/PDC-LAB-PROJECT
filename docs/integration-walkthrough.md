@@ -162,3 +162,4 @@
 - Run a pdc.Worker process on each GUI-configured port to enable TCP scoring.
 
 ## Smoke test
+- The smoke test scans a benign example, a numeric HTTP example, and an invalid string.
