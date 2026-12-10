@@ -58,3 +58,4 @@
 
 ## Fixed thread pool
 - Detector.parallel creates an executor with the selected thread count.
+- It builds one Callable per URL.
