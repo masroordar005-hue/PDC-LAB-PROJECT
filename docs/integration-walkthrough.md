@@ -46,3 +46,4 @@
 - User information in the URI adds two points.
 - The keyword check lowercases the input with Locale.ROOT.
 - The keywords are verify, login, password, and urgent.
+- A keyword match adds two points once for the rule.
