@@ -36,3 +36,4 @@
 - All execution modes share this same scoring method.
 
 ## Scheme and host signals
+- Plain HTTP adds one point.
