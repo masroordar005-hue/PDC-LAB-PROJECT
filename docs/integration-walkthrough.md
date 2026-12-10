@@ -134,3 +134,4 @@
 - Master awaits all job futures before returning the shared array.
 
 ## Distributed agreement
+- App compares the TCP score array against its sequential baseline.
