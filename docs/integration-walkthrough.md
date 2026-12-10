@@ -152,3 +152,4 @@
 - The file starts with URL,Score,Result as its header.
 - The URL field is surrounded by double quotes.
 - Embedded double quotes in URLs are doubled.
+- The file uses the current rows from the result table.
