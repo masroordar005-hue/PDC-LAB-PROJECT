@@ -121,3 +121,4 @@
 
 ## Worker scoring
 - DataInputStream reads the request count first.
+- The worker rejects negative counts and counts above 100000.
