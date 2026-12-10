@@ -116,3 +116,4 @@
 - Worker takes its bind port from the first command-line argument.
 - It binds a ServerSocket on the loopback address.
 - The listener accepts connections in a loop.
+- Each accepted socket has a ten-second read timeout.
